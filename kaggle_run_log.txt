@@ -1,0 +1,161 @@
+Journal d'execution (extrait) - version Kaggle GPU, Save & Run All
+Donnees : MicroLens-1M MMCTR | 5 epoques | lots de 256 | historique de 50 clics
+Source : journal de la version Kaggle (lignes brutes, aucune valeur modifiee)
+----------------------------------------------------------------------
+dossier de donnees : /kaggle/input/datasets/zouhriazhayra/microlens-mmctr | calcul sur : cuda
+[    84s] train (6155540, 8) | valid (340220, 8) | test (343025, 8)
+[    84s] nombre d'items : 91718 | nombre d'utilisateurs : 1000001
+[    86s] bloc contenu OK
+[    93s] co-occurrences : 22796062 paires distinctes
+[   108s] SVD OK
+[   108s] ecrit item_emb_task1.npy (91718, 128) | items avec signal comportemental : 91005
+[   133s] pret : 6155540 lignes d'entrainement, 340220 de validation, 343025 de test
+[   133s] donnees envoyees sur cuda
+parametres entrainables : 23325269
+[   155s] epoch 1 step 1000 loss 0.4559
+[   170s] epoch 1 step 2000 loss 0.4213
+[   184s] epoch 1 step 3000 loss 0.4107
+[   199s] epoch 1 step 4000 loss 0.4006
+[   214s] epoch 1 step 5000 loss 0.3996
+[   216s] === epoch 1 step 5000 : AUC valid = 0.82155  <- meilleur
+[   231s] epoch 1 step 6000 loss 0.3936
+[   246s] epoch 1 step 7000 loss 0.3922
+[   261s] epoch 1 step 8000 loss 0.3907
+[   276s] epoch 1 step 9000 loss 0.3878
+[   291s] epoch 1 step 10000 loss 0.3867
+[   294s] === epoch 1 step 10000 : AUC valid = 0.83324  <- meilleur
+[   308s] epoch 1 step 11000 loss 0.3835
+[   323s] epoch 1 step 12000 loss 0.3830
+[   338s] epoch 1 step 13000 loss 0.3827
+[   353s] epoch 1 step 14000 loss 0.3814
+[   368s] epoch 1 step 15000 loss 0.3795
+[   371s] === epoch 1 step 15000 : AUC valid = 0.84122  <- meilleur
+[   386s] epoch 1 step 16000 loss 0.3769
+[   400s] epoch 1 step 17000 loss 0.3787
+[   415s] epoch 1 step 18000 loss 0.3762
+[   430s] epoch 1 step 19000 loss 0.3757
+[   445s] epoch 1 step 20000 loss 0.3747
+[   448s] === epoch 1 step 20000 : AUC valid = 0.84375  <- meilleur
+[   463s] epoch 1 step 21000 loss 0.3733
+[   477s] epoch 1 step 22000 loss 0.3728
+[   492s] epoch 1 step 23000 loss 0.3738
+[   507s] epoch 1 step 24000 loss 0.3718
+[   522s] epoch 2 step 25000 loss 0.3489
+[   525s] === epoch 2 step 25000 : AUC valid = 0.85016  <- meilleur
+[   540s] epoch 2 step 26000 loss 0.3667
+[   555s] epoch 2 step 27000 loss 0.3642
+[   569s] epoch 2 step 28000 loss 0.3666
+[   584s] epoch 2 step 29000 loss 0.3670
+[   599s] epoch 2 step 30000 loss 0.3649
+[   602s] === epoch 2 step 30000 : AUC valid = 0.85324  <- meilleur
+[   617s] epoch 2 step 31000 loss 0.3663
+[   632s] epoch 2 step 32000 loss 0.3624
+[   647s] epoch 2 step 33000 loss 0.3627
+[   661s] epoch 2 step 34000 loss 0.3638
+[   676s] epoch 2 step 35000 loss 0.3628
+[   679s] === epoch 2 step 35000 : AUC valid = 0.85465  <- meilleur
+[   694s] epoch 2 step 36000 loss 0.3620
+[   709s] epoch 2 step 37000 loss 0.3623
+[   724s] epoch 2 step 38000 loss 0.3617
+[   738s] epoch 2 step 39000 loss 0.3613
+[   753s] epoch 2 step 40000 loss 0.3605
+[   756s] === epoch 2 step 40000 : AUC valid = 0.85796  <- meilleur
+[   771s] epoch 2 step 41000 loss 0.3608
+[   786s] epoch 2 step 42000 loss 0.3594
+[   801s] epoch 2 step 43000 loss 0.3624
+[   816s] epoch 2 step 44000 loss 0.3594
+[   830s] epoch 2 step 45000 loss 0.3581
+[   833s] === epoch 2 step 45000 : AUC valid = 0.86030  <- meilleur
+[   848s] epoch 2 step 46000 loss 0.3609
+[   863s] epoch 2 step 47000 loss 0.3574
+[   878s] epoch 2 step 48000 loss 0.3584
+[   893s] epoch 3 step 49000 loss 0.3174
+[   907s] epoch 3 step 50000 loss 0.3490
+[   910s] === epoch 3 step 50000 : AUC valid = 0.86188  <- meilleur
+[   925s] epoch 3 step 51000 loss 0.3464
+[   940s] epoch 3 step 52000 loss 0.3494
+[   955s] epoch 3 step 53000 loss 0.3492
+[   970s] epoch 3 step 54000 loss 0.3500
+[   985s] epoch 3 step 55000 loss 0.3485
+[   987s] === epoch 3 step 55000 : AUC valid = 0.86353  <- meilleur
+[  1002s] epoch 3 step 56000 loss 0.3462
+[  1017s] epoch 3 step 57000 loss 0.3476
+[  1032s] epoch 3 step 58000 loss 0.3493
+[  1047s] epoch 3 step 59000 loss 0.3483
+[  1062s] epoch 3 step 60000 loss 0.3496
+[  1064s] === epoch 3 step 60000 : AUC valid = 0.86501  <- meilleur
+[  1079s] epoch 3 step 61000 loss 0.3494
+[  1094s] epoch 3 step 62000 loss 0.3466
+[  1109s] epoch 3 step 63000 loss 0.3458
+[  1124s] epoch 3 step 64000 loss 0.3470
+[  1139s] epoch 3 step 65000 loss 0.3468
+[  1142s] === epoch 3 step 65000 : AUC valid = 0.86611  <- meilleur
+[  1156s] epoch 3 step 66000 loss 0.3474
+[  1171s] epoch 3 step 67000 loss 0.3452
+[  1186s] epoch 3 step 68000 loss 0.3459
+[  1201s] epoch 3 step 69000 loss 0.3465
+[  1216s] epoch 3 step 70000 loss 0.3460
+[  1219s] === epoch 3 step 70000 : AUC valid = 0.86768  <- meilleur
+[  1234s] epoch 3 step 71000 loss 0.3470
+[  1248s] epoch 3 step 72000 loss 0.3437
+[  1263s] epoch 4 step 73000 loss 0.2888
+[  1278s] epoch 4 step 74000 loss 0.3377
+[  1293s] epoch 4 step 75000 loss 0.3336
+[  1296s] === epoch 4 step 75000 : AUC valid = 0.86854  <- meilleur
+[  1311s] epoch 4 step 76000 loss 0.3346
+[  1326s] epoch 4 step 77000 loss 0.3368
+[  1340s] epoch 4 step 78000 loss 0.3367
+[  1355s] epoch 4 step 79000 loss 0.3345
+[  1370s] epoch 4 step 80000 loss 0.3337
+[  1373s] === epoch 4 step 80000 : AUC valid = 0.86910  <- meilleur
+[  1388s] epoch 4 step 81000 loss 0.3353
+[  1403s] epoch 4 step 82000 loss 0.3358
+[  1418s] epoch 4 step 83000 loss 0.3348
+[  1433s] epoch 4 step 84000 loss 0.3348
+[  1447s] epoch 4 step 85000 loss 0.3342
+[  1450s] === epoch 4 step 85000 : AUC valid = 0.86951  <- meilleur
+[  1465s] epoch 4 step 86000 loss 0.3336
+[  1480s] epoch 4 step 87000 loss 0.3345
+[  1495s] epoch 4 step 88000 loss 0.3350
+[  1510s] epoch 4 step 89000 loss 0.3345
+[  1525s] epoch 4 step 90000 loss 0.3343
+[  1527s] === epoch 4 step 90000 : AUC valid = 0.87013  <- meilleur
+[  1542s] epoch 4 step 91000 loss 0.3366
+[  1557s] epoch 4 step 92000 loss 0.3345
+[  1572s] epoch 4 step 93000 loss 0.3339
+[  1587s] epoch 4 step 94000 loss 0.3341
+[  1602s] epoch 4 step 95000 loss 0.3358
+[  1605s] === epoch 4 step 95000 : AUC valid = 0.87077  <- meilleur
+[  1619s] epoch 4 step 96000 loss 0.3319
+[  1634s] epoch 5 step 97000 loss 0.2659
+[  1649s] epoch 5 step 98000 loss 0.3275
+[  1664s] epoch 5 step 99000 loss 0.3259
+[  1679s] epoch 5 step 100000 loss 0.3274
+[  1682s] === epoch 5 step 100000 : AUC valid = 0.87054
+[  1697s] epoch 5 step 101000 loss 0.3264
+[  1711s] epoch 5 step 102000 loss 0.3270
+[  1726s] epoch 5 step 103000 loss 0.3265
+[  1741s] epoch 5 step 104000 loss 0.3278
+[  1756s] epoch 5 step 105000 loss 0.3267
+[  1759s] === epoch 5 step 105000 : AUC valid = 0.87070
+[  1774s] epoch 5 step 106000 loss 0.3260
+[  1789s] epoch 5 step 107000 loss 0.3263
+[  1803s] epoch 5 step 108000 loss 0.3272
+[  1818s] epoch 5 step 109000 loss 0.3270
+[  1833s] epoch 5 step 110000 loss 0.3256
+[  1836s] === epoch 5 step 110000 : AUC valid = 0.87083  <- meilleur
+[  1851s] epoch 5 step 111000 loss 0.3261
+[  1866s] epoch 5 step 112000 loss 0.3255
+[  1881s] epoch 5 step 113000 loss 0.3273
+[  1895s] epoch 5 step 114000 loss 0.3269
+[  1910s] epoch 5 step 115000 loss 0.3274
+[  1913s] === epoch 5 step 115000 : AUC valid = 0.87088  <- meilleur
+[  1928s] epoch 5 step 116000 loss 0.3264
+[  1943s] epoch 5 step 117000 loss 0.3262
+[  1958s] epoch 5 step 118000 loss 0.3274
+[  1973s] epoch 5 step 119000 loss 0.3266
+[  1987s] epoch 5 step 120000 loss 0.3278
+[  1990s] === epoch 5 step 120000 : AUC valid = 0.87091  <- meilleur
+[  1997s] === fin d'entrainement : AUC valid = 0.87091
+[  1997s] MEILLEUR AUC VALIDATION = 0.87091
+[  2001s] OK : (343025, 2) lignes ecrites -> submission.zip pret pour Codabench
