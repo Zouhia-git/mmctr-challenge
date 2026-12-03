@@ -5,3 +5,5 @@ polars
 scikit-learn
 scipy
 pyarrow
+matplotlib
+jupyterlab
